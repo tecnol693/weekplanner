@@ -1,6 +1,7 @@
 # Weekplanner
 
 CLI tool to manage and plan a weekly schedule
+
 Quite customable and lightweight
 
 ## WIP
