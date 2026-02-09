@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weekplanner"
+version = "0.1.0"
+authors = [
+	{name = "tecnol", email = "tecnol@tuta.io"}
+]
+description = "Plan your week in the terminal"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+dependencies = [
+	"dotenv",
+	"readchar",
+	"platformdirs",
+	"colorama",
+]
+
+[project.scripts]
+weekplanner = "weekplanner.main:main"
